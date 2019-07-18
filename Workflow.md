@@ -4,7 +4,7 @@ Set value original estimate if it was not yet set.
 
 While working with issue developer updates worklog daily.
 
-Developer finishes the issue, he moves it to the **_"To review"_**, assignes CTO to the "reviewers" of this request.
+Developer finishes the issue, he moves it to the **_"To review"_**, and assignes it to CTO, creates PR, adds CTO to the "reviewers" of this request.
 
 CTO does review and accepts (Accept button in github) pull request if everything is fine. Otherwise ticket goes back to the **_"To do"_** column. A small comment is added on GitHub to notice the ticket moved back to **_"To do"_**. 
 
